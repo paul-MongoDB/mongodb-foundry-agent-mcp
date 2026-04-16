@@ -46,6 +46,11 @@ Thumbs.db
 .env.local
 *.env
 
+# Claude Code
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
 # Logs
 *.log
 logs/
